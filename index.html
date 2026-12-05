@@ -2,14 +2,63 @@
 layout: default
 title: Home
 ---
+<style>
+.kategori-alani {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin: 35px 0;
+}
+.kategori-kart {
+  padding: 25px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #333;
+  background: #f5eef8;
+  transition: 0.3s;
+}
+.kategori-kart:hover {
+  transform: translateY(-5px);
+}
+.kategori-kart h3 {
+  margin: 0 0 8px;
+}
+@media(max-width: 600px) {
+  .kategori-alani {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
 
+<section class="kategori-alani">
+  <a class="kategori-kart" href="{{ '/categories/siir/' | relative_url }}">
+    <h3>✍️ Şiirler</h3>
+    <p>Duyguların dizelere dönüştüğü yer.</p>
+  </a>
+
+  <a class="kategori-kart" href="{{ '/categories/fabl/' | relative_url }}">
+    <h3>🦊 Fabllar</h3>
+    <p>Hayvanların anlattığı güzel dersler.</p>
+  </a>
+
+  <a class="kategori-kart" href="{{ '/categories/deneme/' | relative_url }}">
+    <h3>📝 Denemeler</h3>
+    <p>Özgür düşünceler ve fikirler.</p>
+  </a>
+
+  <a class="kategori-kart" href="{{ '/categories/hikaye/' | relative_url }}">
+    <h3>📚 Hikâyeler</h3>
+    <p>Hayal gücünden doğan öyküler.</p>
+  </a>
+</section>
 {% if page.url == "/" %}
 
 <!-- Featured
 ================================================== -->
 <section class="featured-posts">
     <div class="section-title">
-        <h2><span>Featured</span></h2>
+        <h2><span>Öne Çıkanlar
+        </span></h2>
     </div>
     <div class="row">
 
@@ -34,7 +83,7 @@ title: Home
 
     <div class="section-title">
 
-        <h2><span>All Stories</span></h2>
+       <h2><span>Tüm Yazılar</span></h2>
 
     </div>
 
