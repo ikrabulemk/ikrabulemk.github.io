@@ -8,7 +8,6 @@ permalink: /search.json
     "baslik": {{ yazi.title | jsonify }},
     "url": {{ yazi.url | relative_url | jsonify }},
     "yazar": {{ yazi.author | default: "Anonim" | jsonify }},
-    "ozet": {{ yazi.content | strip_html | normalize_whitespace | truncate: 400 | jsonify }}
-  }{% unless forloop.last %},{% endunless %}
+"ozet": {{ yazi.content | strip_html | normalize_whitespace | truncate: 400 | jsonify }}  }{% unless forloop.last %},{% endunless %}
 {% endfor %}
 ]
