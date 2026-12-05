@@ -168,3 +168,13 @@ main.kap { padding-top: 2rem; padding-bottom: 3rem; min-height: 60vh; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+.gonder-form { display: grid; gap: 1rem; max-width: 640px; }
+.gonder-form label { display: grid; gap: .35rem; font-weight: 600; }
+.gonder-form input, .gonder-form select, .gonder-form textarea {
+  padding: .7rem 1rem; border: 1px solid #d9d2e9; border-radius: 12px;
+  font: inherit; background: #fff;
+}
+.gonder-form button {
+  justify-self: start; padding: .7rem 1.6rem; border: 0; border-radius: 999px;
+  background: #4a3f6b; color: #fff; font: inherit; cursor: pointer;
+}
