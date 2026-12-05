@@ -14,6 +14,8 @@
           </li>
         {% endfor %}
         <li><a href="{{ '/gonder/' | relative_url }}"{% if page.url == '/gonder/' %} aria-current="page"{% endif %}>Yazını Gönder</a></li>
+
+        <li><a href="{{ '/yazarlar/' | relative_url }}"{% if page.url == '/yazarlar/' %} aria-current="page"{% endif %}>Yazarlar</a></li>
         <li><a href="{{ '/hakkinda/' | relative_url }}"{% if page.url == '/hakkinda/' %} aria-current="page"{% endif %}>Hakkında</a></li>
       </ul>
 
