@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{% assign kat = site.data.kategoriler | where: "slug", page.kategori | first %}
+{% assign yazilar = site.categories[page.kategori] %}
+<header class="sayfa-ust" style="--vurgu: {{ kat.renk }}">
+  <h1>{{ kat.simge }} {{ kat.ad }}</h1>
+  <p>{{ kat.aciklama }}</p>
+</header>
+
+{% if yazilar.size > 0 %}
+  <div class="yazi-liste">
+    {% for yazi in yazilar %}
+      {% include yazi-kart.html yazi=yazi %}
+    {% endfor %}
+  </div>
+{% else %}
+  <p class="bos">Bu bölümde henüz yayınlanmış yazı yok. İlk yazı senden gelsin! <a href="{{ '/gonder/' | relative_url }}">Yazını gönder</a></p>
+{% endif %}

@@ -1,0 +1,27 @@
+- slug: siir
+  ad: Şiirler
+  tekil: Şiir
+  simge: "🪶"
+  renk: "#B4456B"
+  aciklama: Duyguların dizelere dönüştüğü yer.
+
+- slug: fabl
+  ad: Fabller
+  tekil: Fabl
+  simge: "🦊"
+  renk: "#2F7D5B"
+  aciklama: Hayvanların anlattığı güzel dersler.
+
+- slug: deneme
+  ad: Denemeler
+  tekil: Deneme
+  simge: "✍️"
+  renk: "#2F5FA8"
+  aciklama: Özgür düşünceler ve fikirler.
+
+- slug: hikaye
+  ad: Hikâyeler
+  tekil: Hikâye
+  simge: "📖"
+  renk: "#C77D1A"
+  aciklama: Hayal gücünden doğan öyküler.

@@ -1,0 +1,25 @@
+{% assign kat_slug = include.yazi.categories | first %}
+{% assign kat = site.data.kategoriler | where: "slug", kat_slug | first %}
+{% assign yazar = include.yazi.author | default: "Anonim" %}
+<article class="yazi-kart" style="--vurgu: {{ kat.renk }}">
+  <a class="yazi-kart-gorsel" href="{{ include.yazi.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    {% if include.yazi.kapak %}
+      <img src="{{ include.yazi.kapak | relative_url }}" alt="{{ include.yazi.kapak_alt | default: '' }}" loading="lazy">
+    {% else %}
+      <div class="varsayilan-gorsel">{{ kat.simge }}</div>
+    {% endif %}
+  </a>
+  <div class="yazi-kart-ic">
+    <a class="etiket" href="{{ '/kategori/' | append: kat.slug | append: '/' | relative_url }}">{{ kat.simge }} {{ kat.tekil }}</a>
+    <h3><a href="{{ include.yazi.url | relative_url }}">{{ include.yazi.title }}</a></h3>
+    <p class="ozet">{{ include.yazi.excerpt | strip_html | normalize_whitespace | truncate: 110 }}</p>
+    <div class="yazar-satir">
+      {% include rozet.html ad=yazar renk=kat.renk foto=include.yazi.yazar_foto %}
+      <span>
+        <a href="{{ '/yazarlar/' | relative_url }}#{{ yazar | slugify: 'latin' }}">{{ yazar }}</a>
+        {% if include.yazi.sinif %}· {{ include.yazi.sinif }}{% endif %}
+        · {{ include.yazi.date | date: "%d.%m.%Y" }}
+      </span>
+    </div>
+  </div>
+</article>

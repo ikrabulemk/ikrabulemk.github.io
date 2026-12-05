@@ -1,0 +1,2 @@
+{% assign bas = include.ad | strip | slice: 0, 1 | upcase %}
+<span class="rozet{% if include.buyuk %} buyuk{% endif %}" style="--vurgu: {{ include.renk }}" aria-hidden="true">{% if include.foto %}<img src="{{ include.foto | relative_url }}" alt="">{% else %}{{ bas }}{% endif %}</span>

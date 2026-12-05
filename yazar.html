@@ -1,0 +1,30 @@
+---
+layout: default
+title: Yazarlar
+permalink: /yazarlar/
+---
+<header class="sayfa-ust">
+  <h1>👥 Yazarlar</h1>
+  <p>Blogumuza yazan arkadaşlarımız ve yazıları.</p>
+</header>
+
+{% assign gruplar = site.posts | group_by: "author" | sort: "name" %}
+{% for g in gruplar %}
+  {% assign ad = g.name %}
+  {% if ad == "" or ad == nil %}{% assign ad = "Anonim" %}{% endif %}
+  {% assign ilk = g.items | first %}
+  {% assign kat_slug = ilk.categories | first %}
+  {% assign kat = site.data.kategoriler | where: "slug", kat_slug | first %}
+  <section class="yazar-bolum" id="{{ ad | slugify: 'latin' }}" style="--vurgu: {{ kat.renk }}">
+    <h2>{% include rozet.html ad=ad renk=kat.renk foto=ilk.yazar_foto %} {{ ad }}</h2>
+    <div class="yazi-liste">
+      {% for yazi in g.items %}
+        {% include yazi-kart.html yazi=yazi %}
+      {% endfor %}
+    </div>
+  </section>
+{% endfor %}
+
+{% if gruplar.size == 0 %}
+  <p class="bos">Henüz yayınlanmış yazı yok.</p>
+{% endif %}

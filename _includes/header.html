@@ -1,0 +1,26 @@
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="marka" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+
+    <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç">☰</button>
+
+    <nav id="ana-menu" class="menu" aria-label="Ana menü">
+      <ul>
+        <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Ana Sayfa</a></li>
+        {% for k in site.data.kategoriler %}
+          {% assign kurl = '/kategori/' | append: k.slug | append: '/' %}
+          <li>
+            <a href="{{ kurl | relative_url }}" style="--vurgu: {{ k.renk }}"{% if page.url == kurl or page.categories contains k.slug %} aria-current="page"{% endif %}>{{ k.simge }} {{ k.ad }}</a>
+          </li>
+        {% endfor %}
+        <li><a href="{{ '/gonder/' | relative_url }}"{% if page.url == '/gonder/' %} aria-current="page"{% endif %}>Yazını Gönder</a></li>
+        <li><a href="{{ '/hakkinda/' | relative_url }}"{% if page.url == '/hakkinda/' %} aria-current="page"{% endif %}>Hakkında</a></li>
+      </ul>
+
+      <form class="arama" role="search" onsubmit="return false">
+        <input type="search" id="arama-kutusu" placeholder="Yazılarda ara…" aria-label="Yazılarda ara" autocomplete="off">
+        <div id="arama-sonuc" class="arama-sonuc" hidden></div>
+      </form>
+    </nav>
+  </div>
+</header>

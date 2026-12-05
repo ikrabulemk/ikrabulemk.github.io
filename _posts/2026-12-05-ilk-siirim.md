@@ -1,15 +1,10 @@
-
 ---
-layout: post
-title: "İlk Şiirim"
+title: "Gökyüzünde Yıldızlar"
 date: 2026-12-05
-author: "Öğrenci Adı"
+author: "Örnek Yazar"
+sinif: "9-A"
 categories: [siir]
 ---
-
-# İlk Şiirim
-
-Buraya şiirini yazabilirsin.
 
 Gökyüzünde yıldızlar,
 Hayallerimde umutlar.
