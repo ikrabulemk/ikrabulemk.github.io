@@ -1,4 +1,17 @@
-<form class="gonder-form" id="gonder-form" action="https://hook.eu1.make.com/https://hook.eu1.make.com/ahc6rfoa2aavf8r4lkkujjtctaol1l4n" method="POST">
+---
+layout: default
+title: Yazını Gönder
+permalink: /gonder/
+---
+<header class="sayfa-ust">
+  <h1>Yazını Gönder</h1>
+  <p>Şiirini, fablını, denemeni ya da hikâyeni bizimle paylaş.</p>
+</header>
+
+<p>Aşağıdaki formu doldur. Gönderdiğin yazı doğrudan yayınlanır, lütfen kurallara uygun yaz.</p>
+
+
+<form class="gonder-form" id="gonder-form" action="https://hook.eu1.make.com/ahc6rfoa2aavf8r4lkkujjtctaol1l4n" method="POST">
   <label>Adın Soyadın
     <input type="text" name="yazar" required>
   </label>
