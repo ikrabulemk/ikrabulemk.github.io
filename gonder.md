@@ -1,4 +1,4 @@
-<form class="gonder-form" action="https://formspree.io/f/xoewqvpo" method="POST">
+<form class="gonder-form" id="gonder-form" action="https://hook.eu1.make.com/https://hook.eu1.make.com/ahc6rfoa2aavf8r4lkkujjtctaol1l4n" method="POST">
   <label>Adın Soyadın
     <input type="text" name="yazar" required>
   </label>
@@ -25,3 +25,16 @@
   <input type="text" name="_gotcha" style="display:none">
   <button type="submit">Gönder</button>
 </form>
+<p id="gonder-sonuc" hidden>Yazın gönderildi! Birkaç dakika içinde sitede görünecek.</p>
+<script>
+document.getElementById('gonder-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = e.target;
+  fetch(f.action, { method: 'POST', body: new FormData(f), mode: 'no-cors' })
+    .then(function () {
+      f.hidden = true;
+      document.getElementById('gonder-sonuc').hidden = false;
+    })
+    .catch(function () { alert('Gönderilemedi, lütfen tekrar dene.'); });
+});
+</script>
