@@ -11,7 +11,7 @@ permalink: /gonder/
 <p>Aşağıdaki formu doldur. Gönderdiğin yazı doğrudan yayınlanır, lütfen kurallara uygun yaz.</p>
 
 
-<form class="gonder-form" id="gonder-form" action="[https://hook.eu1.make.com/ahc6rfoa2aavf8r4lkkujjtctaol1l4n](https://script.google.com/macros/s/AKfycby-96sccRdC2LzkwkuGFN_GFkstBgY8vze2dChOa8r2eSOLsoePZ3FmhaIC73Bq5Tuwvg/exec)" method="POST">
+<form class="gonder-form" id="gonder-form" action="(https://script.google.com/macros/s/AKfycby-96sccRdC2LzkwkuGFN_GFkstBgY8vze2dChOa8r2eSOLsoePZ3FmhaIC73Bq5Tuwvg/exec)" method="POST">
   <label>Adın Soyadın
     <input type="text" name="yazar" required>
   </label>
