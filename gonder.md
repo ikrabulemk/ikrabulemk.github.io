@@ -9,7 +9,7 @@ permalink: /gonder/
 </header>
 
 <p>Aşağıdaki formu doldur. Gönderdiğin yazı doğrudan yayınlanır, lütfen kurallara uygun yaz.</p>
-<form class="gonder-form" id="gonder-form" action="(https://script.google.com/macros/s/AKfycby-96sccRdC2LzkwkuGFN_GFkstBgY8vze2dChOa8r2eSOLsoePZ3FmhaIC73Bq5Tuwvg/exec)" method="POST">
+<form class="gonder-form" id="gonder-form" action="https://script.google.com/macros/library/d/1_AWTGwBmmbigXo8WtCb-4d3K5g6MH9eHbCOC6o6A1yHxR86gFS7qexNK/3" method="POST">
   <label>Adın Soyadın
     <input type="text" name="yazar" required>
   </label>
